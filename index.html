@@ -1,0 +1,436 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="FOODHUB - Delicious food delivered fresh to your doorstep.">
+    <title>FOODHUB | Delicious Food, Delivered Fresh</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="header">
+    <nav class="navbar container">
+        <a href="#home" class="logo">FOOD<span>HUB.</span></a>
+
+        <div class="nav-links" id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#menu">Our Menu</a>
+            <a href="#about">About</a>
+            <a href="#offers">Offers</a>
+            <a href="#reviews">Reviews</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <div class="nav-actions">
+            <button class="icon-btn" id="themeToggle" aria-label="Toggle theme">☾</button>
+            <button class="cart-btn" id="cartToggle">
+                🛒 <span class="cart-count" id="cartCount">0</span>
+            </button>
+            <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+        </div>
+    </nav>
+</header>
+
+<main>
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+    <div class="container hero-grid">
+        <div class="hero-content">
+            <span class="eyebrow">🍴 WELCOME TO FOODHUB</span>
+
+            <h1>
+                Delicious Food.<br>
+                <span>Happy Moments.</span>
+            </h1>
+
+            <p>
+                Experience the taste of happiness with our freshly prepared
+                meals. Delicious food, amazing flavours and fast delivery
+                right to your doorstep.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary">Explore Menu →</a>
+                <a href="#about" class="btn btn-outline">Discover More</a>
+            </div>
+
+            <div class="hero-stats">
+                <div>
+                    <h3>50+</h3>
+                    <p>Food Items</p>
+                </div>
+                <div>
+                    <h3>4.9★</h3>
+                    <p>Customer Rating</p>
+                </div>
+                <div>
+                    <h3>30 min</h3>
+                    <p>Delivery Time</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <div class="hero-food">
+                <img
+                    src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=900"
+                    alt="Fresh delicious burger">
+            </div>
+            <div class="floating-card">
+                <span>⭐ 4.9/5</span>
+                <p>Loved by food lovers</p>
+            </div>
+            <div class="delivery-card">
+                🚀 Free delivery on orders above ₹499
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features section-padding">
+    <div class="container feature-grid">
+        <div class="feature">
+            <div class="feature-icon">🥗</div>
+            <div>
+                <h3>Fresh Ingredients</h3>
+                <p>Freshness in every bite</p>
+            </div>
+        </div>
+
+        <div class="feature">
+            <div class="feature-icon">🚀</div>
+            <div>
+                <h3>Fast Delivery</h3>
+                <p>At your doorstep quickly</p>
+            </div>
+        </div>
+
+        <div class="feature">
+            <div class="feature-icon">👨‍🍳</div>
+            <div>
+                <h3>Expert Chefs</h3>
+                <p>Made with love and care</p>
+            </div>
+        </div>
+
+        <div class="feature">
+            <div class="feature-icon">💳</div>
+            <div>
+                <h3>Easy Payments</h3>
+                <p>Simple checkout experience</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CATEGORIES -->
+<section class="categories section-padding">
+    <div class="container">
+        <div class="section-heading">
+            <span class="eyebrow">EXPLORE OUR FOOD</span>
+            <h2>Browse By <span>Category</span></h2>
+            <p>Discover something delicious for every craving.</p>
+        </div>
+
+        <div class="category-grid">
+            <button class="category-card active" data-category="All">
+                <span>🍽️</span><h3>All Food</h3>
+            </button>
+            <button class="category-card" data-category="Burger">
+                <span>🍔</span><h3>Burgers</h3>
+            </button>
+            <button class="category-card" data-category="Pizza">
+                <span>🍕</span><h3>Pizza</h3>
+            </button>
+            <button class="category-card" data-category="Pasta">
+                <span>🍝</span><h3>Pasta</h3>
+            </button>
+            <button class="category-card" data-category="Dessert">
+                <span>🍰</span><h3>Desserts</h3>
+            </button>
+            <button class="category-card" data-category="Drinks">
+                <span>🥤</span><h3>Drinks</h3>
+            </button>
+        </div>
+    </div>
+</section>
+
+<!-- MENU -->
+<section class="menu-section section-padding" id="menu">
+    <div class="container">
+        <div class="section-heading">
+            <span class="eyebrow">OUR SPECIAL MENU</span>
+            <h2>Popular <span>Dishes</span></h2>
+            <p>Our most loved dishes, prepared fresh for you.</p>
+        </div>
+
+        <div class="menu-tools">
+            <div class="search-box">
+                <span>🔍</span>
+                <input type="search" id="searchInput"
+                       placeholder="Search your favourite food...">
+            </div>
+
+            <select id="sortSelect" aria-label="Sort food">
+                <option value="default">Sort By</option>
+                <option value="low">Price: Low to High</option>
+                <option value="high">Price: High to Low</option>
+                <option value="rating">Top Rated</option>
+            </select>
+        </div>
+
+        <div class="food-grid" id="foodGrid">
+            <!-- Food cards generated through JavaScript -->
+        </div>
+
+        <p class="no-results" id="noResults" hidden>
+            No food items found. Try another search!
+        </p>
+    </div>
+</section>
+
+<!-- SPECIAL OFFER -->
+<section class="offer-section section-padding" id="offers">
+    <div class="container">
+        <div class="offer-content">
+            <div>
+                <span class="eyebrow">LIMITED TIME OFFER</span>
+                <h2>Get 20% OFF on<br>your first order!</h2>
+                <p>Use the coupon code below and enjoy your favourite food.</p>
+                <div class="coupon">
+                    <span>FOOD20</span>
+                    <button id="copyCoupon">Copy Code</button>
+                </div>
+                <a href="#menu" class="btn btn-primary">Order Now →</a>
+            </div>
+            <div class="offer-image">
+                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=800"
+                     alt="Special pizza offer">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about-section section-padding" id="about">
+    <div class="container about-grid">
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=900"
+                 alt="Restaurant dining experience">
+            <div class="about-experience">
+                <strong>100%</strong>
+                <span>Quality & Taste</span>
+            </div>
+        </div>
+
+        <div class="about-content">
+            <span class="eyebrow">ABOUT FOODHUB</span>
+            <h2>We Make Food That Makes You <span>Happy.</span></h2>
+            <p>
+                FOODHUB is passionate about bringing people together through
+                delicious food. We combine quality ingredients, creative
+                recipes and great service to make every meal memorable.
+            </p>
+            <div class="about-points">
+                <p>✓ Fresh and quality ingredients</p>
+                <p>✓ Carefully prepared meals</p>
+                <p>✓ Customer-first service</p>
+            </div>
+            <a href="#menu" class="btn btn-primary">Explore Our Menu →</a>
+        </div>
+    </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews-section section-padding" id="reviews">
+    <div class="container">
+        <div class="section-heading">
+            <span class="eyebrow">CUSTOMER LOVE</span>
+            <h2>What People <span>Say</span></h2>
+            <p>Some love from our happy food lovers.</p>
+        </div>
+
+        <div class="review-grid">
+            <article class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>"Amazing food quality and fantastic flavours. I really enjoyed my order!"</p>
+                <div class="review-user">
+                    <div class="avatar">P</div>
+                    <div><h4>Priya Sharma</h4><small>Happy Customer</small></div>
+                </div>
+            </article>
+
+            <article class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>"The pizza was delicious and the ordering experience was very smooth."</p>
+                <div class="review-user">
+                    <div class="avatar">R</div>
+                    <div><h4>Rahul Verma</h4><small>Happy Customer</small></div>
+                </div>
+            </article>
+
+            <article class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>"Great variety, tasty food and a beautiful experience. Highly recommended!"</p>
+                <div class="review-user">
+                    <div class="avatar">A</div>
+                    <div><h4>Ananya Singh</h4><small>Happy Customer</small></div>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="newsletter-section section-padding">
+    <div class="container newsletter-box">
+        <span class="eyebrow">STAY CONNECTED</span>
+        <h2>Get Delicious Updates!</h2>
+        <p>Subscribe to receive exclusive offers and food updates.</p>
+
+        <form id="newsletterForm" class="newsletter-form">
+            <input type="email" id="newsletterEmail"
+                   placeholder="Enter your email address" required>
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+        <p id="newsletterMessage" class="form-message" aria-live="polite"></p>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-section section-padding" id="contact">
+    <div class="container">
+        <div class="section-heading">
+            <span class="eyebrow">GET IN TOUCH</span>
+            <h2>Contact <span>Us</span></h2>
+            <p>Have a question? We would love to hear from you.</p>
+        </div>
+
+        <form id="contactForm" class="contact-form">
+            <div class="form-row">
+                <input type="text" id="contactName" placeholder="Your Name" required>
+                <input type="email" id="contactEmail" placeholder="Your Email" required>
+            </div>
+            <input type="text" id="contactSubject" placeholder="Subject" required>
+            <textarea id="contactMessage" rows="5"
+                      placeholder="Write your message..." required></textarea>
+            <button type="submit" class="btn btn-primary">Send Message →</button>
+            <p id="contactFeedback" class="form-message" aria-live="polite"></p>
+        </form>
+    </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container footer-grid">
+        <div>
+            <a href="#home" class="logo footer-logo">FOOD<span>HUB.</span></a>
+            <p>Good food, great mood. Bringing happiness to your table, one meal at a time.</p>
+            <div class="social-links">
+                <a href="#contact" aria-label="Facebook">f</a>
+                <a href="#contact" aria-label="Instagram">◎</a>
+                <a href="#contact" aria-label="Twitter">𝕏</a>
+            </div>
+        </div>
+
+        <div>
+            <h3>Quick Links</h3>
+            <a href="#home">Home</a>
+            <a href="#menu">Our Menu</a>
+            <a href="#about">About Us</a>
+            <a href="#offers">Offers</a>
+        </div>
+
+        <div>
+            <h3>Our Services</h3>
+            <a href="#menu">Food Ordering</a>
+            <a href="#menu">Takeaway</a>
+            <a href="#contact">Customer Support</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <div>
+            <h3>Contact Details</h3>
+            <p>📍 Your City, India</p>
+            <p>✉ hello@foodhub.example</p>
+            <p>☎ +91 98765 43210</p>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 FOODHUB. All Rights Reserved. Made with ❤️</p>
+    </div>
+</footer>
+
+<!-- SHOPPING CART -->
+<div class="cart-overlay" id="cartOverlay"></div>
+
+<aside class="cart-panel" id="cartPanel"
+       role="dialog" aria-modal="true" aria-label="Shopping cart">
+    <div class="cart-header">
+        <h2>Your Cart 🛒</h2>
+        <button id="closeCart" class="close-btn" aria-label="Close cart">✕</button>
+    </div>
+
+    <div id="cartItems" class="cart-items"></div>
+
+    <div class="cart-footer">
+        <div class="cart-total">
+            <span>Subtotal</span>
+            <strong id="cartSubtotal">₹0</strong>
+        </div>
+        <div class="cart-total">
+            <span>Delivery Fee</span>
+            <strong id="deliveryFee">₹0</strong>
+        </div>
+        <div class="cart-total grand-total">
+            <span>Total</span>
+            <strong id="cartTotal">₹0</strong>
+        </div>
+        <button class="btn btn-primary checkout-btn" id="checkoutBtn">
+            Proceed to Checkout →
+        </button>
+        <p class="cart-note">Demo checkout – no real payment is processed.</p>
+    </div>
+</aside>
+
+<!-- CHECKOUT MODAL -->
+<div class="modal-overlay" id="checkoutModal">
+    <div class="checkout-modal">
+        <button class="close-btn modal-close" id="closeCheckout" aria-label="Close checkout">✕</button>
+        <h2>Complete Your Order</h2>
+        <p>Enter your delivery details.</p>
+
+        <form id="checkoutForm">
+            <input type="text" id="customerName" placeholder="Full Name" required>
+            <input type="tel" id="customerPhone" placeholder="10-digit mobile number"
+                   pattern="[0-9]{10}" maxlength="10" required>
+            <textarea id="customerAddress" placeholder="Delivery Address" required></textarea>
+            <select id="paymentMethod" required>
+                <option value="">Select Payment Method</option>
+                <option value="Cash on Delivery">Cash on Delivery</option>
+                <option value="UPI (Demo)">UPI (Demo)</option>
+            </select>
+            <button type="submit" class="btn btn-primary">Place Demo Order</button>
+        </form>
+        <p id="orderMessage" class="form-message" aria-live="polite"></p>
+    </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
